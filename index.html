@@ -8,7 +8,7 @@
 
   <!-- 카카오톡 등 링크 공유 시 미리보기 문구 -->
   <meta property="og:title" content="한림대학교 의과대학 오케스트라" />
-  <meta property="og:description" content="회지 제29호 · 공식 유튜브 채널 및 네이버 밴드 안내" />
+  <meta property="og:description" content="공식 유튜브 채널 및 네이버 밴드 안내" />
   <meta property="og:type" content="website" />
 
   <!-- 표지 분위기와 어울리는 영문·국문 세리프 서체 -->
@@ -62,7 +62,7 @@
 
     .frame {
       width: 100%;
-      max-width: 440px;
+      max-width: 460px;
       padding: 8px;
       border: 1px solid rgba(244, 234, 223, 0.14);
       border-radius: 4px;
@@ -71,7 +71,7 @@
 
     .card {
       position: relative;
-      padding: 46px 28px 36px;
+      padding: 46px 26px 46px;
       background: var(--card-bg);
       border: 1px solid var(--border-fine);
       border-radius: 2px;
@@ -81,22 +81,13 @@
       box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
     }
 
-    .eyebrow {
-      font-family: 'Cormorant Garamond', 'Noto Serif KR', serif;
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.22em;
-      color: var(--champagne);
-      margin-bottom: 22px;
-    }
-
-    /* 동아리 로고 이미지를 쓸 때 활성화되는 영역 */
+    /* 투명 배경 로고(logo.png) 영역 */
     .emblem {
-      width: 82px;
+      width: 96px;
       height: auto;
       display: block;
-      margin: 0 auto 20px;
-      opacity: 0.94;
+      margin: 0 auto 22px;
+      opacity: 0.96;
       filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.5));
     }
 
@@ -145,7 +136,7 @@
 
     .greeting {
       font-family: 'Noto Serif KR', serif;
-      font-size: 13.8px;
+      font-size: 13.2px;
       line-height: 1.85;
       color: var(--ivory-soft);
       margin-bottom: 30px;
@@ -225,28 +216,6 @@
       color: var(--ivory);
     }
 
-    footer {
-      margin-top: 30px;
-      padding-top: 18px;
-      border-top: 1px solid rgba(244, 234, 223, 0.12);
-    }
-
-    .concert {
-      font-family: 'Noto Serif KR', serif;
-      font-size: 12.5px;
-      letter-spacing: 0.04em;
-      color: var(--champagne);
-      line-height: 1.7;
-    }
-
-    .copy {
-      margin-top: 10px;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 12px;
-      letter-spacing: 0.14em;
-      color: rgba(196, 174, 149, 0.6);
-    }
-
     @keyframes fadeUp {
       from {
         opacity: 0;
@@ -269,7 +238,7 @@
 
     @media (max-width: 380px) {
       .card {
-        padding: 38px 20px 30px;
+        padding: 38px 20px 38px;
       }
       .link-btn {
         padding: 14px 15px;
@@ -280,13 +249,13 @@
 <body>
   <main class="frame">
     <section class="card" aria-label="한림대학교 의과대학 오케스트라 공식 채널 안내">
-      <p class="eyebrow">ISSUE NO. 29 · 회지 제29호</p>
-
-      <!--
-        [선택] 표지 왼쪽의 오케스트라 로고 PNG 파일이 있다면
-        index.html과 같은 폴더에 logo.png로 올린 뒤, 바로 아래 줄의 주석 기호만 지워 주세요.
-      -->
-      <!-- <img src="logo.png" alt="한림대학교 의과대학 오케스트라 로고" class="emblem" /> -->
+      <!-- 투명 배경 로고 파일을 같은 폴더에 logo.png 이름으로 올리면 표시됩니다 -->
+      <img
+        src="logo.png"
+        alt="한림대학교 의과대학 오케스트라 로고"
+        class="emblem"
+        onerror="this.style.display='none'"
+      />
 
       <h1>
         HALLYM<br />
@@ -341,14 +310,6 @@
           <span class="arrow" aria-hidden="true">→</span>
         </a>
       </nav>
-
-      <footer>
-        <p class="concert">
-          제37회 정기연주회<br />
-          2027. 01. 09 (토) · 광림아트센터 장천홀
-        </p>
-        <p class="copy">© HALLYM MEDICAL ORCHESTRA</p>
-      </footer>
     </section>
   </main>
 </body>
